@@ -1,5 +1,5 @@
 # Publish
 
-`npm run clean`
-`npm run module`
-`npm publish`
+- `npm run clean`
+- `npm run module`
+- `npm publish`
