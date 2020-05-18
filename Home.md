@@ -1,3 +1,7 @@
+# Develop
+
+- `npm start`
+
 # Publish
 
 - `npm run clean`
